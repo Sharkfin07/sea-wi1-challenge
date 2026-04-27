@@ -1,0 +1,70 @@
+:root {
+	--bg: #f4f6fb;
+	--card: #ffffff;
+	--text: #1f2937;
+	--muted: #6b7280;
+	--primary: #2563eb;
+	--primary-hover: #1d4ed8;
+	--border: #dbe2f1;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 10cm;
+	min-height: 100vh;
+	padding: 0px;
+}
+
+.container {
+	width: 100%;
+	max-width: 520px;
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-radius: 16px;
+	padding: 24px;
+	box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+h1 {
+}
+
+.subtitle {
+}
+
+.input-group {
+}
+
+#todo-input {
+}
+
+#todo-input:focus {
+}
+
+#add-btn {
+}
+
+#todo-list {
+	list-style: none;
+	margin: 18px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 10px;
+}
+
+#todo-list li {
+	border: 1px solid var(--border);
+	border-radius: 10px;
+	padding: 10px 12px;
+	background: #f8fbff;
+}
+
+/* TODO CSS (Beginner): Lengkapi style untuk task yang sudah selesai */
+/*
+.completed {
+    text-decoration: line-through;
+    color:
+}
+*/

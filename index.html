@@ -1,16 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/styles.css">
-    <title>SEA Challenge</title>
+    <title>BurhanList - TODO List Andalan Anak SEA!</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
+    <main class="container">
+        <!-- TODO 1 (HTML & CSS - Beginner): Tambahkan logo di atas header 1 -->
+        <!-- Bonus poin kalau logonya letaknya disamping kiri header 1 :O -->
+        <h1>BurhanList</h1>
+        <p class="subtitle">Web Development Workshop Challenge</p>
 
-    <script src="./js/script.js"></script>
+        <!-- TODO 2 (HTML - Beginner): Tambahkan elemen tambahan jika ingin mempercantik tampilan header -->
+        <section class="todo-app" aria-label="Aplikasi To-Do List">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="Tulis tugas baru..." aria-label="Input tugas">
+                <button id="add-btn" type="button">Add</button>
+            </div>
+
+            <ul id="todo-list" aria-live="polite"></ul>
+        </section>
+    </main>
+
+    <script src="./app.js"></script>
 </body>
 
 </html>
