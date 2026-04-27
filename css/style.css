@@ -39,29 +39,10 @@ h1 {
 }
 
 #add-btn {
-	background-color: var(--primary);
-	color: white;
 }
 
 #todo-list {
-	list-style: none;
-	margin: 18px 0 0;
-	padding: 0;
-	display: grid;
-	gap: 10px;
 }
 
 #todo-list li {
-	border: 1px solid var(--border);
-	border-radius: 10px;
-	padding: 10px 12px;
-	background: #f8fbff;
 }
-
-/* TODO CSS (Beginner): Lengkapi style untuk task yang sudah selesai */
-/*
-.completed {
-    text-decoration: line-through;
-    color:
-}
-*/
