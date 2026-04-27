@@ -1,15 +1,32 @@
+const todoInput = document.querySelector("#todo-input");
+const addButton = document.querySelector("#add-btn");
+const todoList = document.querySelector("#todo-list");
+
 function addTask() {
-	// TODO 3: Ambil nilai dari input tugas
-	// TODO 4: Buat elemen <li> baru untuk menampilkan tugas
-	// TODO 5: Masukkan teks tugas ke dalam elemen <li>
-	// TODO 6: Tambahkan elemen <li> ke dalam daftar #todo-list
-	// TODO 7: Kosongkan input setelah tugas ditambahkan
+	const taskValue = todoInput.value.trim();
+
+	if (!taskValue) {
+		return;
+	}
+
+	const listItem = document.createElement("li");
+	listItem.textContent = taskValue;
+
+	todoList.appendChild(listItem);
+	todoInput.value = "";
+	todoInput.focus();
 }
 
-// TODO 1: Pilih tombol add melalui DOM
+addButton.addEventListener("click", addTask);
 
-// TODO 2: Tambahkan event listener klik pada tombol Add
+todoInput.addEventListener("keydown", (event) => {
+	if (event.key === "Enter") {
+		addTask();
+	}
+});
 
-// TODO 9: Tambahkan event listener keyboard (Enter) pada input
-
-// TODO 10 (Bonus): Tambahkan fitur klik pada <li> untuk toggle class .completed
+todoList.addEventListener("click", (event) => {
+	if (event.target.tagName === "LI") {
+		event.target.classList.toggle("completed");
+	}
+});
